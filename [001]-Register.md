@@ -24,7 +24,7 @@ graph TD
     q01 -->|yes| q01s([Check if *email* already in use])
     --> q02{in use?}
     q02 -->|yes| q02e([409 - Conflit Error])
-    q02 -->|no | q02s[Add new *User* with sended \n *email* and *confirmCode*]
+    q02 -->|no | q02s[Add new *User* with sended \n *email*, an random *password* \n and *confirmCode*]
     --> 03[Send confirm e-mail to \n *email* using *confirmCode*]
     --> 04([201 - Created])
 ```
