@@ -1,12 +1,12 @@
 ## Behavior
 
 > <u>**I**</u> an user \
-> <u>**I want**</u> to do register \
+> <u>**I want**</u> to do sign up \
 > <u>**To**</u> access the solution
 
 ## Description
 
-To access the solution, a user needs to submit his email to register.
+To access the solution, a user needs to submit his email to sign up.
 
 The solution will check if the email is already in use. If it is being used, it will not allow registration using the email sent. Otherwise, this user will be registered and then the solution will send a confirmation email.
 
@@ -17,7 +17,7 @@ The user will then need to access their email and follow through with the email 
 ```mermaid
 graph TD
     start((start)) 
-    -->|User| 01[Request to register]
+    -->|User| 01[Request to sign up]
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
     q01 -->|no | q01e([400 - Validation Error])
