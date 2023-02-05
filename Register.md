@@ -12,6 +12,8 @@ The solution will check if the email is already in use. If it is being used, it 
 
 The user will then need to access their email and follow through with the email confirmation use case to proceed with the registration process.
 
+## Fluxogram
+
 ```mermaid
 graph TD
     start((start)) 
