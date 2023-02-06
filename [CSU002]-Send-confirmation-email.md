@@ -1,7 +1,7 @@
 ## Behavior
 
 > <u>**I**</u> an user \
-> <u>**I want**</u> to resend confirmation e-mail \
+> <u>**I want**</u> to send confirmation e-mail \
 > <u>**To**</u> continue editing my profile
 
 ## Description
