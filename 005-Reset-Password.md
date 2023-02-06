@@ -26,3 +26,17 @@ graph TD
     --> 04[Send new reset e-mail to \n *email* using *resetCode*]
     --> 05([200 - Ok])
 ```
+
+## Expected Types
+
+```ts
+type Request = {
+  method: 'PATCH'
+  body: {
+    email: string
+  }
+}
+type Response = {
+  status: 200
+}
+```
