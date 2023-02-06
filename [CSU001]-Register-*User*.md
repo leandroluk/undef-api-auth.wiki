@@ -1,7 +1,7 @@
 ## Behavior
 
 > <u>**I**</u> an user \
-> <u>**I want**</u> to do sign up \
+> <u>**I want**</u> to do register \
 > <u>**To**</u> access the solution
 
 ## Description
