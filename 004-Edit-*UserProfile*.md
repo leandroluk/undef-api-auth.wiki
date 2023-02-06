@@ -34,6 +34,9 @@ graph TD
 ```ts
 type Request = {
   method: 'PUT'
+  params: {
+    id: string
+  }
   body: {
     name: string
     country?: string
