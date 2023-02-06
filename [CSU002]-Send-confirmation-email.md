@@ -22,9 +22,10 @@ graph TD
     q01 -->|yes| q01s[Check if exists an user \nwith sended *email* and \nneeding confirmation]
     --> q02{exists?}
     q02 -->|no | q02e([404 - Not Found Error])
-    q02 -->|yes| q02s[Edit user updating \n*confirmCode*, \n*confirmTTL* \nand *password*]
-    --> 03[Send new confirm \n e-mail to *email* \n using *confirmCode* \n and *password*]
-    --> 04([200 - Ok])
+    q02 -->|yes| q02s[Edit *User* updating *password*]
+    --> 03[Add *UserConfirm* with \n *code* and *expirationTime*]
+    --> 04[Send new confirm \n e-mail to *email* \n using *confirmCode* \n and *password*]
+    --> 05([200 - Ok])
 ```
 
 ## Expected Types
