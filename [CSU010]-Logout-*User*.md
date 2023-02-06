@@ -30,7 +30,7 @@ graph TD
 
 ```ts
 type Request = {
-  method: 'DELETE'
+  method: 'POST'
   headers: {
     authorization: `Bearer ${string}`
   }
