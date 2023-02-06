@@ -13,7 +13,7 @@ If the logoff is not done, the system will consider the tokens invalid through t
 ## Fluxogram
 
 ```mermaid
-ggraph TD
+graph TD
     start((start)) 
     -->|User| 01[Request to logout]
     -->|API | 02[Check if is authenticated]
