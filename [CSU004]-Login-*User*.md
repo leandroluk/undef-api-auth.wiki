@@ -27,7 +27,7 @@ graph TD
     --> q04{is confirmed?}
     q04 -->|no | q04e([401 - Unauthorized Error])
     q04 -->|yes| q04s[Create *BearerAuth*]
-    --> 05[Save *UserLogin* in db]
+    --> 05[Save *UserSession* in db]
     --> 06[Return *BearerAuth*]
     --> 07([200 - Ok])
 ```

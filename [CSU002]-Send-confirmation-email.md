@@ -23,7 +23,7 @@ graph TD
     --> q02{exists?}
     q02 -->|no | q02e([404 - Not Found Error])
     q02 -->|yes| q02s[Edit *User* updating *password*]
-    --> 03[Add *UserConfirm* with \n *code* and *expirationTime*]
+    --> 03[Add *UserConfirm* with \n *code* and *expiresIn*]
     --> 04[Send new confirm \n e-mail to *email* \n using *userId*, *confirmCode* \n and *password*]
     --> 05([200 - Ok])
 ```
