@@ -26,3 +26,17 @@ graph TD
     --> 03[Send new confirm \n e-mail to *email* \n using *confirmCode* \n and *password*]
     --> 04([200 - Ok])
 ```
+
+## Expected Types
+
+```ts
+type Request = {
+  method: 'POST'
+  body: {
+    email: string
+  }
+}
+type Response = {
+  status: 200
+}
+```
