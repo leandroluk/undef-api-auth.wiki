@@ -18,10 +18,10 @@ graph TD
     -->|User| 01[Request to logout]
     -->|API | 02[Check if is authenticated]
     --> q01{is auth?}
-    q01 -->|no | q01e([401 - Unauthorized Error])
+    q01 -->|no | q01n([401 - Unauthorized Error])
     q01 -->|yes| 03[Check if request is valid]
     --> q02{is valid?}
-    q02 -->|no | q02e([400 - Validation Error])
+    q02 -->|no | q02n([400 - Validation Error])
     q02 -->|yes| q02s[Remove *UserSession* in db]
     --> 04([204 - No Content])
 ```

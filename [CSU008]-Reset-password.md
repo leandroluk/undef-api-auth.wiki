@@ -16,10 +16,10 @@ graph TD
     -->|User| 01[Request to reset password]
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
-    q01 -->|no | q01e([400 - Validation Error])
+    q01 -->|no | q01n([400 - Validation Error])
     q01 -->|yes| q01s[Check if exists user by \n*email*]
     --> q02{exists?}
-    q02 -->|no | q02e([404 - Not Found Error])
+    q02 -->|no | q02n([404 - Not Found Error])
     q02 -->|yes| q02s[Update *User* adding \n *resetCode* and *resetTTL*]
     --> 04[Send new reset e-mail to \n *email* using *resetCode*]
     --> 05([200 - Ok])

@@ -18,13 +18,13 @@ graph TD
     -->|User| 01[Request to authorize request]
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
-    q01 -->|no | q01e([400 - Validation Error])
+    q01 -->|no | q01n([400 - Validation Error])
     q01 -->|yes| q01s[Check if *accessToken* is expired]
     --> q02{is expired?}
-    q02 -->|no | q02e([401 - Unauthorized Error])
+    q02 -->|no | q02n([401 - Unauthorized Error])
     q02 -->|yes| q02s[Check if *UserSession* \n and *User* is active \nfor this *accessToken*]
     --> q03{is ok?}
-    q03 -->|no | q03e([401 - Unauthorized Error])
+    q03 -->|no | q03n([401 - Unauthorized Error])
     q03 -->|yes| q03s([200 - Ok])
 ```
 

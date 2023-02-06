@@ -18,14 +18,17 @@ graph TD
     -->|User| 01[Request to resend \nconfirmation e-mail]
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
-    q01 -->|no | q01e([400 - Validation Error])
+    q01 -->|no | q01n([400 - Validation Error])
     q01 -->|yes| q01s[Check if exists an user \nwith sended *email* and \nneeding confirmation]
     --> q02{exists?}
-    q02 -->|no | q02e([404 - Not Found Error])
-    q02 -->|yes| q02s[Edit *User* updating *password*]
-    --> 03[Add *UserConfirm* with \n *code* and *expiresIn*]
-    --> 04[Send new confirm \n e-mail to *email* \n using *userId*, *confirmCode* \n and *password*]
-    --> 05([200 - Ok])
+    q02 -->|no | q02n([404 - Not Found Error])
+    q02 -->|yes| q02s[Check if exists confirmation]
+    --> q03{exists?}
+    q03 -->|yes| q03s[Update existing \n *UserConfirm* changing *code* \n and refreshing *expiresAt*]
+    q03 -->|no | q03n[Edit *User* updating *password*]
+    --> q03n1[Create *UserConfirm* with \n *code* and *expiresIn*]
+    q03s --> 04([200 - Ok])
+    q03n1 --> 04
 ```
 
 ## Expected Types

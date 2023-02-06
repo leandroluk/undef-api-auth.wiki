@@ -16,16 +16,16 @@ graph TD
     -->|User| 01[Request to sign in]
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
-    q01 -->|no | q01e([400 - Validation Error])
+    q01 -->|no | q01n([400 - Validation Error])
     q01 -->|yes| q01s[Check if exists user by \n*email* and *password*]
     --> q02{exists?}
-    q02 -->|no | q02e([401 - Unauthorized Error])
+    q02 -->|no | q02n([401 - Unauthorized Error])
     q02 -->|yes| q02s[Check if user is active]
     --> q03{is active?}
-    q03 -->|no | q03e([403 - Forbidden Error])
+    q03 -->|no | q03n([403 - Forbidden Error])
     q03 -->|yes| q03s[Check if user is confirmed]
     --> q04{is confirmed?}
-    q04 -->|no | q04e([401 - Unauthorized Error])
+    q04 -->|no | q04n([401 - Unauthorized Error])
     q04 -->|yes| q04s[Create *BearerAuth*]
     --> 05[Save *UserSession* in db]
     --> 06[Return *BearerAuth*]
