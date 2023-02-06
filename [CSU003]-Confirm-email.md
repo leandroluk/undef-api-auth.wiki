@@ -28,9 +28,10 @@ graph TD
 
 ```ts
 type Request = {
-  method: 'PATCH'
+  method: 'POST'
   body: {
-    email: string
+    userId: string
+    code: string
   }
 }
 type Response = {
