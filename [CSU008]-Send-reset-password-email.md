@@ -1,7 +1,7 @@
 ## Behavior
 
 > <u>**I**</u> an user \
-> <u>**I want**</u> to reset my password \
+> <u>**I want**</u> to send reset password email \
 > <u>**To**</u> access again the solution
 
 ## Description
