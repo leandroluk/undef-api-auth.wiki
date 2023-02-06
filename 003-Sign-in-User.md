@@ -23,7 +23,10 @@ graph TD
     q02 -->|yes| q02s[Check if user is active]
     --> q03{is active?}
     q03 -->|no | q03e([403 - Forbidden Error])
-    q03 -->|yes| q03s[Create *BearerAuth*]
+    q03 -->|yes| q03s[Check if user is confirmed]
+    --> q04{is confirmed?}
+    q04 -->|no | q04e([401 - Unauthorized Error])
+    q04 -->|yes| q04s[Create *BearerAuth*]
     --> 05[Save *UserLogin* in db]
     --> 06[Return *BearerAuth*]
     --> 07([200 - Ok])
