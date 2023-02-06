@@ -28,3 +28,23 @@ graph TD
     --> 06[Return *BearerAuth*]
     --> 07([200 - Ok])
 ```
+
+## Expected Types
+
+```ts
+type Request = {
+  method: 'POST'
+  body: {
+    email: string
+    password: string
+  }
+}
+type Response = {
+  status: 200
+  body: {
+    type: 'Bearer'
+    accessToken: string
+    refreshToken: string
+  }
+}
+```
