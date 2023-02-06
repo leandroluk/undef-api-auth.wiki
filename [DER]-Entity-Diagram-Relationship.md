@@ -47,12 +47,12 @@ type UserSession = Entity & {
   accessToken: string
   refreshToken: string
 }
-type UserConfirm = Indexable & {
+type UserConfirm = Entity & {
   userId: User['id']
   code: string
   expiresIn: Date
 }
-type UserReset = Indexable & {
+type UserReset = Entity & {
   userId: User['id']
   password: User['password']
   code: string
