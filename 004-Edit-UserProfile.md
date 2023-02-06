@@ -28,3 +28,36 @@ graph TD
     q03 -->|yes| q03s[Upsert *UserProfile* \nrelated with *accessToken*]
     --> 04([200 - Ok])
 ```
+
+## Expected Types
+
+```ts
+type Request = {
+  method: 'PUT'
+  body: {
+    name: string
+    country?: string
+    state?: string
+    city?: string
+    place?: string
+    number?: string
+    complement?: string
+    zipCode?: string
+  }
+}
+type Response = {
+  status: 200,
+  body: {
+    id: string
+    timestamp: string
+    name: string
+    country?: string
+    state?: string
+    city?: string
+    place?: string
+    number?: string
+    complement?: string
+    zipCode?: string
+  }
+}
+```
