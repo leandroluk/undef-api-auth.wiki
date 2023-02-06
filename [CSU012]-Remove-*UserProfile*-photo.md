@@ -16,7 +16,7 @@ graph TD
     -->|User| 01[Request to edit profile]
     -->|API | 02[Check if is authenticated]
     --> q01{is auth?}
-    q01 -->|no | q01e([401 - Unauthorized])
+    q01 -->|no | q01e([401 - Unauthorized Error])
     q01 -->|yes| 03[Check if request is valid]
     --> q02{is valid?}
     q02 -->|no | q02e([400 - Validation Error])
