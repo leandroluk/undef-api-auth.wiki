@@ -29,12 +29,26 @@ graph TD
 
 ```ts
 type Request = {
-  method: 'POST'
+  method: 'get'
   headers: {
     authorization: `Bearer ${string}`
   }
 }
 type Response = {
-  status: 204
+  status: 200,
+  body: {
+    id: string
+    timestamp: Date
+    userId: string
+    photoURL?: string
+    name: string
+    country?: string
+    state?: string
+    city?: string
+    place?: string
+    number?: string
+    complement?: string
+    zipCode?: string
+  }
 }
 ```
