@@ -24,9 +24,9 @@ graph TD
     q02 -->|no | q02n([404 - Not Found Error])
     q02 -->|yes| q02s[Check if exists *UserConfirm* to *User*]
     --> q03{exists?}
-    q03 -->|yes| q03s[Update existing \n *UserConfirm* changing *code* \n and refreshing *expiresAt*]
-    q03 -->|no | q03n[Edit *User* \n updating *password*]
-    --> q03n1[Create *UserConfirm* with \n *code* and *expiresIn*]
+    q03 -->|yes| q03s[Reset *UserConfirm* updating *code* and *expiresAt*]
+    q03 -->|no | q03n[Reset *User* updating *password*]
+    --> q03n1[Add *UserConfirm* to *User*]
     q03s --> 04([200 - Ok])
     q03n1 --> 04
 ```
