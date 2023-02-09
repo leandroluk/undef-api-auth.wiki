@@ -22,10 +22,10 @@ graph TD
     q01 -->|yes| q01s[Check if exists an user \nwith sended *email*]
     --> q02{exists?}
     q02 -->|no | q02n([404 - Not Found Error])
-    q02 -->|yes| q02s[Check if exists confirmation]
+    q02 -->|yes| q02s[Check if exists *UserConfirm* to *User*]
     --> q03{exists?}
     q03 -->|yes| q03s[Update existing \n *UserConfirm* changing *code* \n and refreshing *expiresAt*]
-    q03 -->|no | q03n[Edit *User* updating *password*]
+    q03 -->|no | q03n[Edit *User* \n updating *password*]
     --> q03n1[Create *UserConfirm* with \n *code* and *expiresIn*]
     q03s --> 04([200 - Ok])
     q03n1 --> 04
