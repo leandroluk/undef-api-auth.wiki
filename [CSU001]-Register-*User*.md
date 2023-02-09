@@ -25,9 +25,10 @@ graph TD
     --> q02{in use?}
     q02 -->|yes| q02n([409 - Conflit Error])
     q02 -->|no | q02s[Add new *User* with \n sended *email*, an \nrandom *password* \n and *confirmCode*]
-    --> 03[Add *UserProfile* to new *User*]
-    --> 04[Add *UserConfirm* to *User*]
-    --> 05([201 - Created])
+    --> 03[Add *UserProfile* \n to new *User*]
+    --> 04[Add *UserConfirm* \n to *User*]
+    --> 05[Send user confirm \n e-mail to new *User*]
+    --> 06([201 - Created])
 ```
 
 ## Expected Types
