@@ -19,7 +19,7 @@ graph TD
     -->|API | 02[Check if request is valid]
     --> q01{is valid?}
     q01 -->|no | q01n([400 - Validation Error])
-    q01 -->|yes| q01s[Check if exists an user \nwith sended *email* and \nneeding confirmation]
+    q01 -->|yes| q01s[Check if exists an user \nwith sended *email*]
     --> q02{exists?}
     q02 -->|no | q02n([404 - Not Found Error])
     q02 -->|yes| q02s[Check if exists confirmation]
